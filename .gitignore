@@ -1,0 +1,7 @@
+# Generated simulation artifacts
+simulation/alu_sim
+and_gate_sim
+*.vcd
+
+# macOS metadata
+.DS_Store
